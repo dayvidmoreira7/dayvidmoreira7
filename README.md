@@ -6,7 +6,7 @@
 </h3>
 
 <h6>
-    Tenho 23 anos, trabalho com desenvolvimento desde os 16 (iniciei com
+    Tenho 27 anos, trabalho com desenvolvimento desde os 16 (iniciei com
     <br />
     desenvolvimento de jogos, mais tarde migrei para os aplicativos e websites).
     <br />
